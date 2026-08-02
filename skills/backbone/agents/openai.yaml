@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backbone"
+  short_description: "Cut glazing, own errors, get to work"
+  default_prompt: "Use $backbone to cut the praise, acknowledge the task or error briefly, and get to work."

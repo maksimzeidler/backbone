@@ -1,0 +1,42 @@
+{
+  "name": "backbone-ai",
+  "version": "0.1.0",
+  "description": "Give AI coding agents a backbone: no glazing, concise error ownership, immediate work.",
+  "type": "module",
+  "bin": {
+    "backbone-ai": "./bin/backbone.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check bin/backbone.mjs && node --check lib/installer.mjs && npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    ".codex-plugin",
+    "bin",
+    "lib",
+    "rules",
+    "skills",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "hermes",
+    "prompt",
+    "skill"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/ThinkPool-io/backbone#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThinkPool-io/backbone.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ThinkPool-io/backbone/issues"
+  }
+}
