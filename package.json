@@ -31,12 +31,12 @@
     "skill"
   ],
   "license": "MIT",
-  "homepage": "https://github.com/ThinkPool-io/backbone#readme",
+  "homepage": "https://github.com/maksimzeidler/backbone#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ThinkPool-io/backbone.git"
+    "url": "git+https://github.com/maksimzeidler/backbone.git"
   },
   "bugs": {
-    "url": "https://github.com/ThinkPool-io/backbone/issues"
+    "url": "https://github.com/maksimzeidler/backbone/issues"
   }
 }

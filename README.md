@@ -7,15 +7,15 @@ Backbone removes reflexive agreement, praise, apology theater, and verbose task 
 ## Install everywhere
 
 ```bash
-npx -y github:ThinkPool-io/backbone install --all
+npx -y github:maksimzeidler/backbone install --all
 ```
 
 Install for one or more runtimes:
 
 ```bash
-npx -y github:ThinkPool-io/backbone install --codex
-npx -y github:ThinkPool-io/backbone install --claude
-npx -y github:ThinkPool-io/backbone install --hermes
+npx -y github:maksimzeidler/backbone install --codex
+npx -y github:maksimzeidler/backbone install --claude
+npx -y github:maksimzeidler/backbone install --hermes
 ```
 
 Without runtime flags, Backbone detects installed agents and asks which ones to modify. Use `--dry-run` to inspect the planned changes first.
@@ -37,8 +37,8 @@ Existing instructions are preserved. Reinstalling updates the managed block with
 ## Status and uninstall
 
 ```bash
-npx -y github:ThinkPool-io/backbone status --all
-npx -y github:ThinkPool-io/backbone uninstall --all
+npx -y github:maksimzeidler/backbone status --all
+npx -y github:maksimzeidler/backbone uninstall --all
 ```
 
 Uninstall removes only Backbone’s marker-fenced instructions and installer-owned skill directories. Unowned files are preserved.

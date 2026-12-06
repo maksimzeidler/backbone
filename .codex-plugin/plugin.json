@@ -3,11 +3,11 @@
   "version": "0.2.0",
   "description": "Stop AI agents from reflexively agreeing, groveling, and wasting tokens before doing the work.",
   "author": {
-    "name": "ThinkPool",
-    "url": "https://github.com/ThinkPool-io"
+    "name": "Maksim Zeidler",
+    "url": "https://github.com/maksimzeidler"
   },
-  "homepage": "https://github.com/ThinkPool-io/backbone",
-  "repository": "https://github.com/ThinkPool-io/backbone",
+  "homepage": "https://github.com/maksimzeidler/backbone",
+  "repository": "https://github.com/maksimzeidler/backbone",
   "license": "MIT",
   "keywords": ["agents", "concise", "sycophancy", "tokens", "workflow"],
   "skills": "./skills/",
