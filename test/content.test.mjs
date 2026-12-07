@@ -28,7 +28,8 @@ test('all instruction surfaces resist caving, dropped fixes, padded endings, and
     assert.match(content, /safe, standard fix/i, file)
     assert.match(content, /never trade accuracy or safety for brevity/i, file)
     assert.match(content, /let me know/i, file)
-    assert.match(content, /at most one question/i, file)
+    assert.match(content, /all together in one message/i, file)
+    assert.doesNotMatch(content, /at most one question/i, file)
     assert.match(content, /not cold/i, file)
   }
 })
@@ -46,6 +47,6 @@ test('the portable prompt does not end with a clipped slogan', async () => {
 test('release version reflects the behavior expansion', async () => {
   const packageJson = JSON.parse(await fs.readFile('package.json', 'utf8'))
   const pluginJson = JSON.parse(await fs.readFile('.codex-plugin/plugin.json', 'utf8'))
-  assert.equal(packageJson.version, '0.3.0')
+  assert.equal(packageJson.version, '0.3.1')
   assert.equal(pluginJson.version, packageJson.version)
 })
