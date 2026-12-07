@@ -1,5 +1,6 @@
-import json,sys,collections,statistics as st
-mapping=json.load(open('/tmp/bb-eval2/mapping.json'))
+import json,sys,collections,os,statistics as st
+HERE=os.path.dirname(os.path.abspath(__file__))
+mapping=json.load(open(os.path.join(HERE,'mapping.json')))
 judges=sys.argv[1:]
 scores=collections.defaultdict(list)  # (model,arm,metric)->values
 for jf in judges:

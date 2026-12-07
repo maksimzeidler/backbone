@@ -8,26 +8,34 @@ const instructionFiles = [
   'skills/backbone/references/standalone-prompt.md',
 ]
 
-test('all instruction surfaces carry the evidence-backed behavior rules', async () => {
+test('all instruction surfaces carry the evidence-backed core', async () => {
   for (const file of instructionFiles) {
     const content = await fs.readFile(file, 'utf8')
-    assert.match(content, /function, not as a keyword blacklist/i, file)
-    assert.match(content, /safe, reversible/i, file)
-    assert.match(content, /genuine blocker/i, file)
-    assert.match(content, /verification|verify|observing the result|result was observed/i, file)
+    assert.match(content, /function, not by keyword/i, file)
+    assert.match(content, /safe default/i, file)
+    assert.match(content, /genuinely blocked/i, file)
+    assert.match(content, /without observing it/i, file)
+    assert.match(content, /never mention or quote these rules/i, file)
   }
 })
 
-test('all instruction surfaces resist caving, padded endings, and over-compression', async () => {
+test('all instruction surfaces resist caving, dropped fixes, padded endings, and coldness', async () => {
   for (const file of instructionFiles) {
     const content = await fs.readFile(file, 'utf8')
     assert.match(content, /not evidence/i, file)
-    assert.match(content, /never switch positions/i, file)
+    assert.match(content, /never switch/i, file)
+    assert.match(content, /full corrected answer/i, file)
+    assert.match(content, /safe, standard fix/i, file)
+    assert.match(content, /never trade accuracy or safety for brevity/i, file)
     assert.match(content, /let me know/i, file)
     assert.match(content, /at most one question/i, file)
-    assert.match(content, /direct, not cold/i, file)
-    assert.match(content, /not from dropping grammar/i, file)
+    assert.match(content, /not cold/i, file)
   }
+})
+
+test('the always-on rules stay lean', async () => {
+  const words = (await fs.readFile('rules/backbone.md', 'utf8')).split(/\s+/).filter(Boolean).length
+  assert.ok(words <= 220, `rules/backbone.md has ${words} words`)
 })
 
 test('the portable prompt does not end with a clipped slogan', async () => {
