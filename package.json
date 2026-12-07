@@ -1,6 +1,6 @@
 {
   "name": "backbone-ai",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Give AI coding agents a backbone: no glazing, concise error ownership, immediate work.",
   "type": "module",
   "bin": {
